@@ -34,6 +34,10 @@ Me interesa especialmente combinar **redes, servidores, automatización y desarr
 | **[Opscope](https://github.com/nrcb28/opscope)** | Herramienta de diagnóstico para Linux, Windows y macOS: inventario, comprobaciones de salud y seguridad, análisis de evidencias e interfaz web local. | C# · .NET · Sistemas |
 | **[AtlasDB](https://github.com/nrcb28/atlasdb)** | Motor de base de datos relacional educativo con SQL, índices AVL, transacciones, persistencia WAL, consola y servidor TCP. | C17 · C# · SQL |
 | **[Azure Student Notes](https://github.com/nrcb28/azure-student-notes)** | Apuntes técnicos, laboratorios y guías de estudio de Microsoft Azure en varios idiomas. | Azure · Cloud · Documentación |
+| **[CloudCost Compare](https://github.com/nrcb28/CalculatorCLOUD)** | Comparación de costes y proyecciones de gasto en la nube. | React · TypeScript · Rust |
+| **[PaqueteLupa](https://github.com/nrcb28/paquetelupa)** | Revisión local de ZIP de soporte antes de compartirlos. | Python · Privacidad |
+| **[PocketLab](https://github.com/nrcb28/PocketLab)** | Laboratorio portátil para registrar y analizar medidas de sensores. | Kotlin · Android |
+| **[SMR](https://github.com/nrcb28/SMR)** | Prácticas y apuntes de Sistemas Microinformáticos y Redes. | Redes · Sistemas · FP |
 
 > **Mi forma de aprender:** estudiar la teoría, montarlo en un entorno real, comprobar qué falla y documentar una solución reproducible.
 
