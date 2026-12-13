@@ -1,0 +1,31 @@
+name: Verificación
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Comprobar que los proyectos destacados son públicos y únicos
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+          from urllib.request import urlopen
+
+          readme = Path('README.md').read_text(encoding='utf-8')
+          projects = re.findall(r'^\| .*?\]\(https://github\.com/nrcb28/([\w.-]+)\)', readme, re.M)
+          assert projects and len(projects) == len(set(p.lower() for p in projects))
+          for name in projects:
+              with urlopen('https://api.github.com/repos/nrcb28/' + name, timeout=15) as response:
+                  repo = json.load(response)
+              assert not repo['private'] and repo['full_name'].lower() == 'nrcb28/' + name.lower(), name
+          PY
